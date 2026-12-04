@@ -8,8 +8,10 @@ import cashNestImg from '../img/CashNest.jpg';
 import quickBiteImg from '../img/quickbite.jpg';
 import trendFeetImg from '../img/trendfeet.jpg';
 import recipeBookImg from '../img/recipebook.jpg';
+import matImg from '../img/MAT.jpg';
 
 const projectImages = {
+  'Military Asset Tracker (MAT)': matImg,
   CashNest: cashNestImg,
   QuickBite: quickBiteImg,
   'Trend Feet': trendFeetImg,
@@ -21,8 +23,8 @@ export default function Projects() {
     <section id="projects" className="w-full">
       {/* Section Header */}
       <div className="flex items-center justify-between mb-4">
-        <div className="flex items-center gap-2 text-neutral-300 font-medium text-sm sm:text-base">
-          <FaFolderOpen className="text-neutral-400" size={16} />
+        <div className="flex items-center gap-2 text-neutral-800 font-medium text-sm sm:text-base">
+          <FaFolderOpen className="text-neutral-500" size={16} />
           <span>Projects</span>
         </div>
       </div>
@@ -36,10 +38,10 @@ export default function Projects() {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.4, delay: i * 0.1 }}
-            className="flex flex-col sm:flex-row items-start gap-4 sm:gap-6 py-6 sm:py-8 border-b border-neutral-800/50 last:border-0"
+            className="flex flex-col sm:flex-row items-start gap-4 sm:gap-6 py-6 sm:py-8 border-b border-neutral-200 last:border-0"
           >
             {/* Left: Project Image Squircle */}
-            <div className={`w-16 h-16 sm:w-20 sm:h-20 shrink-0 rounded-2xl bg-gradient-to-br ${project.gradient} p-0.5 shadow-xl overflow-hidden`}>
+            <div className={`w-16 h-16 sm:w-20 sm:h-20 shrink-0 rounded-2xl bg-gradient-to-br ${project.gradient} p-0.5 shadow-md overflow-hidden`}>
               <div className="w-full h-full rounded-[14px] overflow-hidden">
                 {projectImages[project.title] ? (
                   <img
@@ -48,7 +50,7 @@ export default function Projects() {
                     className="w-full h-full object-cover hover:scale-110 transition-transform duration-500"
                   />
                 ) : (
-                  <div className="w-full h-full bg-[#0c0d0e]/80 rounded-[14px] flex items-center justify-center text-3xl sm:text-4xl">
+                  <div className="w-full h-full bg-neutral-100 rounded-[14px] flex items-center justify-center text-3xl sm:text-4xl">
                     {project.emoji}
                   </div>
                 )}
@@ -60,8 +62,8 @@ export default function Projects() {
               {/* Header Row: Dot + Title & Year */}
               <div className="flex items-center justify-between mb-3">
                 <div className="flex items-center gap-2.5">
-                  <span className="w-1.5 h-1.5 rounded-full bg-blue-500" />
-                  <h3 className="text-lg font-bold text-white tracking-tight lowercase">
+                  <span className="w-1.5 h-1.5 rounded-full bg-blue-600" />
+                  <h3 className="text-lg font-bold text-neutral-900 tracking-tight lowercase">
                     {project.title}
                   </h3>
                 </div>
@@ -71,7 +73,7 @@ export default function Projects() {
               </div>
 
               {/* Description */}
-              <p className="text-[13px] sm:text-sm text-neutral-400 leading-relaxed mb-5 lowercase">
+              <p className="text-[13px] sm:text-sm text-neutral-600 leading-relaxed mb-5 lowercase">
                 {project.description}
               </p>
 
@@ -80,7 +82,7 @@ export default function Projects() {
                 {project.tech.map((t) => (
                   <span
                     key={t}
-                    className="px-3 py-1 text-[11px] font-mono rounded bg-blue-950/20 text-blue-300 border border-blue-900/40 lowercase"
+                    className="px-3 py-1 text-[11px] font-mono rounded bg-blue-50 text-blue-700 border border-blue-200 lowercase"
                   >
                     {t}
                   </span>
@@ -94,7 +96,7 @@ export default function Projects() {
                     href={project.githubUrl}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="flex items-center gap-1.5 hover:text-blue-400 transition-colors"
+                    className="flex items-center gap-1.5 hover:text-blue-800 transition-colors"
                   >
                     github <FiArrowUpRight size={14} />
                   </a>
@@ -104,7 +106,7 @@ export default function Projects() {
                     href={project.liveUrl}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="flex items-center gap-1.5 hover:text-blue-400 transition-colors"
+                    className="flex items-center gap-1.5 hover:text-blue-800 transition-colors"
                   >
                     site <FiArrowUpRight size={14} />
                   </a>

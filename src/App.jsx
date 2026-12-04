@@ -10,31 +10,31 @@ import Contact from './sections/Contact';
 
 export default function App() {
   return (
-    <div className="relative min-h-screen bg-[#0c0d0e] text-neutral-200 selection:bg-emerald-500 selection:text-black font-sans antialiased overflow-x-hidden pb-16">
+    <div className="relative min-h-screen bg-white text-neutral-800 selection:bg-emerald-500 selection:text-white font-sans antialiased overflow-x-hidden pb-16">
       {/* Centered Content Wrapper */}
       <div className="relative w-full max-w-3xl mx-auto min-h-screen">
         
         {/* Left Dotted Vertical Line */}
         <div 
-          className="pointer-events-none absolute left-0 top-0 bottom-0 w-[1px] z-50 opacity-30" 
-          style={{ backgroundImage: 'radial-gradient(circle, #ffffff 1px, transparent 1px)', backgroundSize: '100% 4px' }} 
+          className="pointer-events-none absolute left-0 top-0 bottom-0 w-[1px] z-50 opacity-15" 
+          style={{ backgroundImage: 'radial-gradient(circle, #000000 1px, transparent 1px)', backgroundSize: '100% 4px' }} 
         />
         
         {/* Right Dotted Vertical Line */}
         <div 
-          className="pointer-events-none absolute right-0 top-0 bottom-0 w-[1px] z-50 opacity-30" 
-          style={{ backgroundImage: 'radial-gradient(circle, #ffffff 1px, transparent 1px)', backgroundSize: '100% 4px' }} 
+          className="pointer-events-none absolute right-0 top-0 bottom-0 w-[1px] z-50 opacity-15" 
+          style={{ backgroundImage: 'radial-gradient(circle, #000000 1px, transparent 1px)', backgroundSize: '100% 4px' }} 
         />
 
         {/* Background Glow Confined Inside Borders */}
         <div className="pointer-events-none absolute inset-0 overflow-hidden z-0">
           <div 
             className="absolute left-[-20%] top-0 w-[140%] h-[800px] opacity-40 blur-[120px] transform-gpu will-change-transform"
-            style={{ background: 'radial-gradient(circle at 30% 20%, rgba(16, 185, 129, 0.10) 0%, transparent 60%)' }}
+            style={{ background: 'radial-gradient(circle at 30% 20%, rgba(16, 185, 129, 0.06) 0%, transparent 60%)' }}
           />
           <div 
             className="absolute right-[-20%] top-[40%] w-[140%] h-[800px] opacity-30 blur-[140px] transform-gpu will-change-transform"
-            style={{ background: 'radial-gradient(circle at 70% 50%, rgba(16, 185, 129, 0.07) 0%, transparent 60%)' }}
+            style={{ background: 'radial-gradient(circle at 70% 50%, rgba(16, 185, 129, 0.04) 0%, transparent 60%)' }}
           />
         </div>
 

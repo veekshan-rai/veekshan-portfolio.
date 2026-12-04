@@ -21,8 +21,8 @@ export default function About() {
     <section id="about" className="w-full">
       {/* Section Header */}
       <div className="flex items-center justify-between mb-5">
-        <div className="flex items-center gap-2 text-neutral-300 font-medium text-sm sm:text-base">
-          <FaCode className="text-neutral-400" size={15} />
+        <div className="flex items-center gap-2 text-neutral-800 font-medium text-sm sm:text-base">
+          <FaCode className="text-neutral-500" size={15} />
           <span>Technologies & Stack</span>
         </div>
       </div>
@@ -33,10 +33,10 @@ export default function About() {
         whileInView={{ opacity: 1, y: 0 }}
         viewport={{ once: true }}
         transition={{ duration: 0.4 }}
-        className="relative rounded-xl border border-neutral-800/90 bg-[#090b0e]/90 p-5 sm:p-6 backdrop-blur-sm overflow-hidden"
+        className="relative rounded-xl border border-neutral-200 bg-neutral-50/80 p-5 sm:p-6 overflow-hidden"
       >
         {/* Subtle Ambient Code Rain Effect */}
-        <div className="pointer-events-none absolute inset-0 opacity-[0.03] bg-[radial-gradient(#38bdf8_1px,transparent_1px)] [background-size:16px_16px]" />
+        <div className="pointer-events-none absolute inset-0 opacity-[0.06] bg-[radial-gradient(#0284c7_1px,transparent_1px)] [background-size:16px_16px]" />
 
         <div className="relative z-10 space-y-6">
           {stackCategories.map((category, index) => (
@@ -44,12 +44,12 @@ export default function About() {
               key={category.title}
               className={`space-y-3 ${
                 index !== stackCategories.length - 1
-                  ? 'border-b border-neutral-800/70 pb-6'
+                  ? 'border-b border-neutral-200 pb-6'
                   : ''
               }`}
             >
               {/* Category Title */}
-              <h3 className="text-xs font-mono tracking-widest text-neutral-400 font-semibold uppercase">
+              <h3 className="text-xs font-mono tracking-widest text-neutral-500 font-semibold uppercase">
                 {category.title}
               </h3>
 
@@ -58,7 +58,7 @@ export default function About() {
                 {category.items.map((item) => (
                   <span
                     key={item}
-                    className="font-mono text-xs sm:text-sm text-cyan-200/90 bg-[#0d1627]/90 border border-cyan-900/60 rounded-md px-3.5 py-1.5 hover:border-cyan-500/80 hover:text-cyan-100 hover:bg-[#121f38] transition-all duration-200 shadow-sm cursor-default"
+                    className="font-mono text-xs sm:text-sm text-sky-800 bg-sky-50 border border-sky-200 rounded-md px-3.5 py-1.5 hover:border-sky-400 hover:text-sky-950 hover:bg-sky-100 transition-all duration-200 shadow-sm cursor-default"
                   >
                     {item}
                   </span>

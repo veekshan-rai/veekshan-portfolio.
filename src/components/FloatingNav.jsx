@@ -49,7 +49,7 @@ export default function FloatingNav() {
 
   return (
     <div className="fixed bottom-6 left-1/2 -translate-x-1/2 z-50 pointer-events-auto">
-      <nav className="flex items-center gap-2 p-2 rounded-full border border-neutral-800/80 bg-[#0a0a0a]/90 backdrop-blur-xl shadow-2xl">
+      <nav className="flex items-center gap-2 p-2 rounded-full border border-neutral-200 bg-white/90 backdrop-blur-xl shadow-lg shadow-neutral-200/70">
         {navItems.map((item) => {
           const Icon = item.icon;
           const isActive = activeSection === item.href.slice(1);
@@ -62,8 +62,8 @@ export default function FloatingNav() {
               title={item.name}
               className={`relative flex items-center justify-center w-12 h-12 rounded-[16px] transition-all duration-300 ${
                 isActive
-                  ? 'bg-blue-950/40 border border-blue-500/60 text-blue-400 shadow-[0_0_15px_rgba(59,130,246,0.15)]'
-                  : 'bg-[#141414] border border-white/5 text-neutral-500 hover:bg-[#1f1f1f] hover:text-neutral-300 hover:border-white/10'
+                  ? 'bg-blue-50 border border-blue-300 text-blue-600 shadow-sm'
+                  : 'bg-neutral-100 border border-neutral-200/80 text-neutral-500 hover:bg-neutral-200/70 hover:text-neutral-900 hover:border-neutral-300'
               }`}
             >
               <Icon className="text-xl" />

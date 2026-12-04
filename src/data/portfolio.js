@@ -37,6 +37,20 @@ export const education = [
 
 export const projects = [
   {
+    id: 5,
+    title: 'Military Asset Tracker (MAT)',
+    subtitle: 'Military Asset Management System',
+    tech: ['Java', 'Spring Boot', 'Spring Security', 'JWT', 'Hibernate', 'MySQL', 'Vercel', 'Render', 'Aiven'],
+    description:
+      'Developed a full-stack Military Asset Tracker to manage and monitor military equipment, purchases, transfers, assignments, and expenditures. Implemented secure REST APIs using Java, Spring Boot, Spring Security, JWT authentication, Hibernate, and MySQL with role-based access control. Deployed on Vercel, Render, and Aiven.',
+    liveUrl: 'https://military-asset-tracker-frontend.vercel.app/login',
+    githubUrl: 'https://github.com/veekshan-rai/Military-Asset-Tracker-Backend',
+    gradient: 'from-emerald-500 to-teal-600',
+    glowColor: 'rgba(16,185,129,0.5)',
+    emoji: '🛡️',
+    year: '2026',
+  },
+  {
     id: 1,
     title: 'CashNest',
     subtitle: 'Finance Tracker',
@@ -85,7 +99,7 @@ export const projects = [
     tech: ['React', 'DummyJSON API', 'CSS'],
     description:
       'A responsive web application that provides cooking instructions and ingredient details using API integration, designed for simplicity and usability.',
-    liveUrl: '#',
+    liveUrl: 'https://recipe-books.vercel.app/',
     githubUrl: 'https://github.com/veekshan-rai/Recipe-Book',
     gradient: 'from-green-500 to-teal-600',
     glowColor: 'rgba(34,197,94,0.5)',
@@ -120,6 +134,13 @@ export const social = {
 export const experience = [];
 
 export const openSourceContributions = [
+  {
+    id: 5,
+    repoOwner: 'veekshan-rai',
+    repoName: 'Military-Asset-Tracker-Backend',
+    description: 'feat(mat): Spring Boot REST APIs with JWT & role-based access control',
+    url: 'https://github.com/veekshan-rai/Military-Asset-Tracker-Backend',
+  },
   {
     id: 1,
     repoOwner: 'veekshan-rai',
